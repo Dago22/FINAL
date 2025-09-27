@@ -1,4 +1,4 @@
-
+MOOD JOURNAY
 Mood Journal - AI-Powered Emotion Tracker
 A simple yet powerful mood tracking application that helps young people and young adults monitor their emotional well-being through journaling and AI-powered sentiment analysis.
 
